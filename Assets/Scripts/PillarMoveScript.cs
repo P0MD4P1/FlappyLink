@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class PillarMoveScript : MonoBehaviour
 {
     [SerializeField] private GameObject pillars;
     [SerializeField] private float moveSpeed; 
