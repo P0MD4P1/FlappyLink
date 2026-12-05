@@ -1,12 +1,18 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PillarMoveScript : MonoBehaviour
 {
-    [SerializeField] private GameObject pillars;
-    [SerializeField] private float moveSpeed; 
-    // Update is called once per frame
+    [SerializeField] private float moveSpeed;
+    [SerializeField] private float deadZone = -15.0f;
+
     void Update()
     {
-        pillars.transform.position += Vector3.left * moveSpeed * Time.deltaTime; 
+        transform.position += Vector3.left * (moveSpeed * Time.deltaTime);
+        if (transform.position.x < deadZone)
+        {
+            Destroy(gameObject);
+        }
     }
-}
+}    
+
