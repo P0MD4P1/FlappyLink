@@ -23,7 +23,6 @@ public class PillarSpawnScript : MonoBehaviour
             {
                 SpawnPillar();
                 _timer -= timerDelay;
-                print("Reset"); 
             }
     }
 }
